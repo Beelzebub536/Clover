@@ -1,9 +1,16 @@
-# React + Vite
+# Cloversoft
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Marketing website for **Cloversoft**, a software services agency: home page with an interactive 3D hero, services with pricing tiers and FAQ, team, careers, about, and an admin login page.
 
-Currently, two official plugins are available:
+**Live:** https://cloversoft.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-"# Clover" 
+![Cloversoft home page](docs/screenshot.png)
+
+## Stack
+React, Vite, Tailwind CSS, Three.js (`@react-three/fiber` + `drei`), Framer Motion, React Router.
+
+## Run locally
+```bash
+npm install
+npm run dev
+```
